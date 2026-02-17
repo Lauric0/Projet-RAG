@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain_text_splitters
+langchain-huggingface
+langchain_ollama
+sentence_transformers
+transformers
+torch
+tensorflow
+chainlit
+dotenv
+chromadb
